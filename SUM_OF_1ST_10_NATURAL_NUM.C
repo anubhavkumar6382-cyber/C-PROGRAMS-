@@ -1,11 +1,9 @@
 #include<stdio.h>
-int main(){
-    int i=1,sum=0;
-    do{
-        sum=sum+i;
-        i++;
-    }while(i<=10);
+int main (){
+    int n,i,sum=0;
+    scanf("%d",&n);
+    for(i=1;i<=n;i++)
+    sum+=i;
     printf("sum=%d",sum);
     return 0;
-    
 }
