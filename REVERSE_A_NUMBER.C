@@ -1,14 +1,12 @@
 #include<stdio.h>
 int main(){
-    int n,digit,rev=0;
-
-    printf("Enter a number:");
+    int n,rev=0,r;
     scanf("%d",&n);
-    while(n!=0)
-    {
-        digit=n%10;
-        rev=rev*10+digit;
-        n=n/10;  
+
+    while(n!=0){
+        r=n%10;
+        rev=rev*10+r;
+        n=n/10;
     }
     printf("Reverse=%d",rev);
     return 0;

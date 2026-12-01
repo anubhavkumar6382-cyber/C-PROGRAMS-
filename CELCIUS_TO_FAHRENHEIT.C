@@ -1,13 +1,12 @@
-#include<stdio.h>
-int main(){
-    float c;
+#include <stdio.h>
 
-    printf("Enter celcius:");
+float convert(float c)
+{
+    return (c * 9 / 5) + 32;
+}
 
-    scanf("%f",&c);
-
-    printf("fahrenheit=%.2f",c*9/5+32);
-
-
-        return 0;
+int main()
+{
+    printf("%.2f", convert(25));
+    return 0;
 }
